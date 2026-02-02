@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "79482917672",
+    "project_id": "danza-15bff",
+    "storage_bucket": "danza-15bff.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:79482917672:android:ed03feb18445cd4be3761d",
+        "android_client_info": {
+          "package_name": "com.example.zomatoclone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxdj23nybadbZlTVybSP6H_B3NoNsaWes"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
